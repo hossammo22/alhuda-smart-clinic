@@ -1,0 +1,2 @@
+run=3 sha=502d826ccc7a0e436594cc0933328b333670c7c8 status=success
+-rw-r--r-- 1 runner runner 12152566 Dec 18 22:14 /home/runner/work/alhuda-smart-clinic/alhuda-smart-clinic/AlhudaSmartClinic-v1.0.3.apk
