@@ -1,0 +1,10 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.json.bak
+# لا ترفع أي ملفات بيانات مرضى
+*.xlsx
+alhuda-*.json

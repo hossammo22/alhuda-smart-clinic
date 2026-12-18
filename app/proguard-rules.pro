@@ -1,0 +1,5 @@
+-keep class net.zetetic.database.** { *; }
+-keep class net.zetetic.** { *; }
+-dontwarn net.zetetic.**
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.Entity class *

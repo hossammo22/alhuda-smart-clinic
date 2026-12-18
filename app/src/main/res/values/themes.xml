@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Alhuda" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pearl</item>
+        <item name="android:statusBarColor">@color/pearl</item>
+        <item name="android:navigationBarColor">@color/pearl</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <color name="pearl">#FFF7F5F0</color>
+    <color name="ic_bg">#FF000000</color>
+</resources>
